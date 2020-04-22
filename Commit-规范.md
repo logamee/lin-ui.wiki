@@ -16,15 +16,15 @@ Commit 规范采用常用的 [Angular](https://github.com/angular/angular) 团�
 
 type 代表本次 commit 的类型，有且仅有如下几种：
 
-- feat - 功能性更新
-- fix - bug 修复
-- style - 改变代码格式（如删除空行、格式化代码、去除不必要的分号等等）
+- feat     - 功能性更新
+- fix      - bug 修复
+- style    - 改变代码格式（如删除空行、格式化代码、去除不必要的分号等等）
 - refactor - 既不是功能更新也不是 bug 修复的更改（建议对代码进行重构的时候使用）
-- perf - 代码改变提高了性能
-- test - 添加测试用例或者修改测试用例
-- build - 修改了构建工具相关的代码或者添加了其他依赖等（如gulp、webpack）
-- chore - 既不是源码的修改，也不是测试用例的修改
-- revert - 撤销之前的提交
+- perf     - 代码改变提高了性能
+- test     - 添加测试用例或者修改测试用例
+- build    - 修改了构建工具相关的代码或者添加了其他依赖等（如gulp、webpack）
+- chore    - 既不是源码的修改，也不是测试用例的修改
+- revert   - 撤销之前的提交
 
 ### scope 规则（必填）
 
