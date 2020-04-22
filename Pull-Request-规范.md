@@ -1,6 +1,6 @@
 ## 概述
 
-Pull Request（以下用pr代称） 需要严格遵循以下原则**：
+pull request（以下用pr代称） 需要严格遵循以下原则**：
 
 - 一个 pr 只围绕一件事
 - 避免过大的 pr
@@ -44,12 +44,28 @@ Pull Request（以下用pr代称） 需要严格遵循以下原则**：
 例如：
 
 - 修复 Collapse 组件无法展开的问题
-- Collapse 组件新增 top 属性
+- Collapse 组件添加 top 属性
 - 新增 Message 组件
 - 删除 Message 组件 color 属性
 - 修改 Message 组件 top 属性单位为 rpx
 
 > 注意英文单词左右添加一个空格方便阅读
+
+
+
+动词建议从下列选项中选取：
+
+- 新增（组件）
+
+- 添加（属性）
+
+- 修改
+
+- 修正
+
+- 删除
+
+  
 
 ### Content
 
