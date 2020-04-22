@@ -119,6 +119,12 @@ BREAKING CHANGE: Notice-Bar组件top属性单位由px改为rpx
 Close #745
 ```
 
+> 推荐 commit 规范信息生成插件
+>
+> - WebStorm - [Git Commit Template](https://plugins.jetbrains.com/plugin/9861-git-commit-template)
+>
+> - Vs Code - [Commit Tagger](https://github.com/Mongkii/Commit-Tagger)
+
 ## 其他事项
 
 一个 commit 应该是一个有意义的 commit
