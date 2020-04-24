@@ -37,7 +37,7 @@ scope 代表本次 commit 的影响范围，暂定规则如下：
 > 注意：
 >
 > - 选取时从上往下匹配
-> - 组件名称应使用大写字母开头，多个单词以`-`连接，如`Collapse`、`Notice-Bar`
+> - 组件名称应使用大写字母开头，多个单词每个单词都以大写开头
 > - 文件名应包含完整后缀，如`index.js`、`.eslintrc.json`
 
 ### subject 规则（必填）
@@ -109,9 +109,9 @@ footer 中只填写两种内容：
 一个完整规范的 Commit 示例如下：
 
 ```
-fix(Notice-Bar)：修改top属性单位为rpx
+fix(NoticeBar)：修改top属性单位为rpx
 
-Notice-Bar组件的top属性单位之前为px，会出现无法自适应的问题。
+NoticeBar组件的top属性单位之前为px，会出现无法自适应的问题。
 更改为rpx后可对屏幕进行自适应。
 
 BREAKING CHANGE: Notice-Bar组件top属性单位由px改为rpx
