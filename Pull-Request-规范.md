@@ -71,6 +71,21 @@ pull request（以下用pr代称） 需要严格遵循以下原则**：
 
 如果这个 pr 解决了某个 issue 提出的 bug 或者 feature，则应在 pr 中将此 issue 关联起来
 
+在 pr 描述中 使用如下关键字可将 issue 关联起来：
+- close
+- closes
+- closed
+- fix
+- fixes
+- fixed
+- resolve
+- resolves
+- resolved
+
+示例： close #756
+
+如果这个 pr 没有解决某个issue，但是和某个 issue 有关联，那么使用下图方式关联 issue：
+
 ![](https://oss.juzibiji.top/image/20200423002907.png)
 
 > 关联 issue 的好处：
