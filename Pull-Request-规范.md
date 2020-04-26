@@ -82,7 +82,7 @@ pull request（以下用pr代称） 需要严格遵循以下原则**：
 
 示例： close #756
 
-如果这个 pr 没有解决某个issue，但是和某个 issue 有关联，那么使用下图方式关联 issue：
+然后在下图中设置关联issue：
 
 ![](https://oss.juzibiji.top/image/20200423002907.png)
 
