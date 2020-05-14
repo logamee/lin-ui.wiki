@@ -88,15 +88,14 @@ footer 中只填写两种内容：
 1. 这次 commit 和某个 issue 相关联，提交后能关闭该 issue，则填写：
 
    ```
-   Close #748
+   close #748
    ```
 
    或者
 
    ```
-   Fix #745
+   fix #745
    ```
-   > 注意`Close`和`Fix`首字母大写
 
 2. 这次 commit 有不兼容上个版本的代码，则以`BREAKING CHANGE: `开头填写不兼容信息，如下：
 
