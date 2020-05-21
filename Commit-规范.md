@@ -105,7 +105,7 @@ footer 中只填写两种内容：
 
 ## Commit 示例
 
-一个完整规范的 Commit 示例如下：
+一个**完整规范且正确**的 Commit 示例如下：
 
 ```
 fix(NoticeBar)：修改top属性单位为rpx
@@ -123,6 +123,37 @@ Close #745
 > - WebStorm - [Git Commit Template](https://plugins.jetbrains.com/plugin/9861-git-commit-template)
 >
 > - Vs Code - [Commit Tagger](https://github.com/Mongkii/Commit-Tagger)
+
+
+
+### 错误示例
+
+1. `subject`描述中出现组件名称
+
+   ```
+   feat(Button): Button 组件新增 size 属性
+   ```
+
+   **因type（括号中的内容）已经指定了组件，所以 subject 描述信息中无需再指明组件**
+
+2. 单词未添加空格
+
+   ```
+   feat(Button): 新增size属性
+   ```
+
+   **为了生成的 changelog 的可读性，所有的单词左右都需要添加一个空格**
+
+3. feat、fix 类型需要慎重使用
+
+   ```
+   feat(Card): 更新 validator 校验器校验规则
+   ```
+
+   **因为 feat 和 fix 类型的 commit 信息会出现在 changelog 中，所以要保证这条信息是面向用户的。如上例所示，因为 validator 仅是我们自己内部使用，并不面向用户，所以用户并不关心这个校验器的新增功能。建议使用 chore 代替此处的 feat（chore 的意思是琐碎的事务）**
+
+
+
 
 ## 其他事项
 
@@ -151,8 +182,5 @@ Close #745
 
 >  **注意**：一个 commit 的提交应该保证代码的可运行性和完整性。
 >
-> - 可运行性：commit 提交后，运行代码不能报错
-> - 完整性：commit 提交后，当前代码中不能包含缺失的功能（如某个功能做了一半就提交）
-
-
-
+>  - 可运行性：commit 提交后，运行代码不能报错
+>  - 完整性：commit 提交后，当前代码中不能包含缺失的功能（如某个功能做了一半就提交）
