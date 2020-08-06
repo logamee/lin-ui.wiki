@@ -57,7 +57,7 @@ scope 代表本次 commit 的影响范围，暂定规则如下：
 - 新增 Collapse 组件
 - 新增 top 属性
 - 删除 color 属性
-- 修复 direction 属性不生效
+- 修复 direction 属性不生效的问题
 - 修正 column 属性拼写
 
 > 注意：
