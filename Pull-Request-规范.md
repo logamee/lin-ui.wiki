@@ -29,11 +29,11 @@ pull request（以下用pr代称） 需要严格遵循以下原则**：
 
 ### Title
 
-因为一个 pr 可能包含多个 commit，所以 title 格式不再采用 commit 的格式。
+#### Pr 仅包含一个 commit
+直接使用 Github 默认填写的信息，即 Title 为 commit msg 的 subject 部分，Content 为 commit msg 的 body 部分
 
-主要格式：`[名词]`+`动词`+`名词`+`[形容词]`+`[名词]`
-
-
+#### Pr 包含多个 commit
+描述清楚这个 Pr 所做的事情，格式：`[名词]`+`动词`+`名词`+`[形容词]`+`[名词]`
 
 例如：
 
